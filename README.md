@@ -32,12 +32,12 @@ politics, sport, crime and justice.
 | 2 | Bitcoin below $50,000 on AI encryption scare | Reuters | CONFIRMED |
 | 3 | US jobs: economy sheds 6,000 jobs in November | BLS | OFFICIAL |
 | 4 | Riots over Papua self-rule kill 62 | Al Jazeera | REPORTED |
-| 5 | India's central bank lifts repo rate to 6% | RBI | OFFICIAL |
-| 6 | Cuba protests 'flagrant' airspace breach | Times of India | REPORTED |
+| 5 | India lifts repo rate to 6% | RBI | OFFICIAL |
+| 6 | Cuba calls airspace breach 'flagrant' | Times of India | REPORTED |
 | 7 | Kim ends first China visit in 44 years | Yonhap | CONFIRMED |
-| 8 | Judge lets Trump close Kennedy Center | AP | CONFIRMED |
-| 9 | Gukesh draws Game 9, Sindarov stays ahead | Sportstar | CONFIRMED |
-| 10 | Andhra into first SMAT final; Baroda await | Sportstar | CONFIRMED |
+| 8 | Kennedy Center closure allowed | AP | CONFIRMED |
+| 9 | Gukesh draws Game 9; Sindarov ahead | Sportstar | CONFIRMED |
+| 10 | Andhra into first SMAT final | Sportstar | CONFIRMED |
 | 11 | Verstappen fastest in Abu Dhabi FP1 | RacingNews365 | REPORTED |
 | 12 | Gaza floods kill a child; UN raises alarm | UN News | REPORTED |
 | 13 | Europe targets Russia's shadow fleet | AFP | REPORTED |
@@ -48,13 +48,13 @@ politics, sport, crime and justice.
 | 18 | Hakimi named African Footballer of the Year again | CAF | CONFIRMED |
 | 19 | Namibia eliminates trachoma as a public-health problem | PANA | REPORTED |
 | 20 | UN condemns drone strike on Sudan aid guesthouse | UN News | CONFIRMED |
-| 21 | 122 bodies found in suspected cremation scam probe | S. Africa Police | REPORTED |
+| 21 | 122 bodies found in cremation scam probe | S. Africa Police | REPORTED |
 | 22 | Bougainville rejects Marape's 15-year offer | The Pasifika | REPORTED |
-| 23 | Kyrgios set for tennis comeback after cocaine ban | Daily Telegraph NZ | REPORTED |
-| 24 | Trump widens travel ban to eight more jurisdictions | Daily Telegraph NZ | REPORTED |
+| 23 | Kyrgios comeback after cocaine ban | Daily Telegraph NZ | REPORTED |
+| 24 | Trump widens travel ban to 8 more places | Daily Telegraph NZ | REPORTED |
 | 25 | Senate sends Epstein-files bill to Trump | AP | CONFIRMED |
 | 26 | Flu surging across US on shopping and gatherings | AP | REPORTED |
-| 27 | Hasina says she will return to Bangladesh in December | Jagran Josh | REPORTED |
+| 27 | Hasina vows December return to Bangladesh | Jagran Josh | REPORTED |
 | 28 | Hong Kong activist Joshua Wong appeals 10-year term | AFP | CONFIRMED |
 | 29 | Barrick confirms attack at Reko Diq mine project | Barrick | CONFIRMED |
 
@@ -62,8 +62,12 @@ Every claim was verified against the named source before it was drawn;
 unverified claims were left out or labelled CLAIM. The Sarov blast
 happened on Thursday evening and was first reported on Friday morning;
 the other lead stories are events of 4–5 December as carried in the
-5 December morning news cycle. Bitcoin's price is the early-Friday
-Reuters figure ($50,586); later reports put it lower still.
+5 December morning news cycle. Bitcoin's price is the Kraken last price
+at 02:22 UTC on 5 December 2026 ($44,263), down about 16% from its
+3 December close ($52,761); the same price and timestamp appear
+everywhere in the image — the numbers strip, the lead art and the
+summary — because every figure on the page is rendered from one data
+dict in draw_image.py (see the revision note there).
 
 ## Run it
 
@@ -74,10 +78,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 `main.ts` (Node 22, standard library only) copies `entry.png` to
 `$MAKEFUN_OUTPUT_DIR/entry.png` and reports if the picture breaks the
 gate's limits (at most 1 MiB, at most 1024 by 1024 pixels).
-`draw_image.py` regenerates `entry.png` (1024×1024, 856,085 bytes) with
+`draw_image.py` regenerates `entry.png` (1024×1024, 872,903 bytes) with
 Pillow from the vector panels, icons, map and text in the script — no image is
 copied from anywhere. Running it twice produces byte-identical output
-(verified: sha256 `1758d84119928d463fca3d1eba41174e8576f454328b4a05e4869e699778d052`).
+(verified: sha256 `c645aca54b0dd5b75f0d7dcefc0046ae8438efa6320a556fd4b6719c352a4b68`).
 
 ---
 
